@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mattecno.github.io/apublicitaria-site/sitemap.xml
